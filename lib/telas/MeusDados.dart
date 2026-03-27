@@ -41,7 +41,7 @@ const List<Projeto> meusProjetos = [
     titulo: 'App de Portfólio',
     descricao: 'Este app! Desenvolvido em Flutter como primeiro projeto mobile.',
     linguagem: 'Flutter / Dart',
-    imagemPath: 'assets/axis.png', 
+    imagemPath: 'assets/appflutter.png', 
   ),
   Projeto(
     titulo: 'AXIS',
@@ -53,7 +53,7 @@ const List<Projeto> meusProjetos = [
     titulo: 'Part Number',
     descricao: 'Site criado para sugestão de part numbrers mais sustentáveis con análise de IA preditiva.',
     linguagem: 'React / Python',
-    imagemPath: 'assets/partnumber.svg', 
+    imagemPath: 'assets/logopn.png', 
   ),
   Projeto(
     titulo: 'TPM One',

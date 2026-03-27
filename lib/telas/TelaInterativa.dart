@@ -131,7 +131,7 @@ class _TelaInterativaState extends State<TelaInterativa> {
   }
 }
 
-// ─── Formulário de entrada de dados
+// Formulário de entrada de dados
 
 class _CartaoFormulario extends StatelessWidget {
   final TextEditingController controladorNome;

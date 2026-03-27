@@ -14,7 +14,6 @@ import 'package:portfolio_app/tema.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Deixa a barra de status transparente pra ficar mais bonito
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
       statusBarColor: Colors.transparent,
@@ -49,7 +48,6 @@ class TelaPrincipal extends StatefulWidget {
 }
 
 class _TelaPrincipalState extends State<TelaPrincipal> {
-  // Qual aba está selecionada? Começa pela apresentação (índice 0)
   int _abaAtual = 0;
 
   static const List<Widget> _telas = [
@@ -101,8 +99,7 @@ class _BarraNavegacao extends StatelessWidget {
         color: Cores.fundoCard,
         border: Border(
           top: BorderSide(color: Cores.borda, width: 1),
-        ),
-        // Sombra sutil para separar do conteúdo
+          ),
         boxShadow: [
           BoxShadow(
             color: Colors.black.withOpacity(0.3),
